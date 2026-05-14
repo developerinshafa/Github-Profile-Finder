@@ -4,6 +4,7 @@ A simple and responsive GitHub Profile Finder built using HTML, CSS, and JavaScr
 This application allows users to search for GitHub profiles and view public account information using the GitHub API.
 
 
+
 **Features**
 🔍 Search GitHub users by username
 
@@ -86,6 +87,12 @@ Real-time GitHub user search
 Dynamic profile rendering
 Handles invalid usernames gracefully
 Displays loading animation during API calls
+
+
+LINK: https://inshafa-github-profile-finder.netlify.app/
+
+GitHub Link:https://github.com/developerinshafa/Github-Profile-Finder
+
 
 
 **Author**
